@@ -1,0 +1,4 @@
+TP MongoDB — version Python — USAL6U 2026-2027
+Consulter TP_MongoDB_Python.pdf. Les fichiers .py sont les programmes et squelettes étudiants. Le corrigé est distribué séparément. Les données sont fictives et françaises. Aucune programmation Java ou Scala.
+Le document .tex utilise uniquement les six packages habituels : inputenc, fontenc, amsmath, graphicx, listings et xcolor.
+Pour les commandes multi-lignes, utiliser bash/Linux/WSL.
